@@ -1,0 +1,22 @@
+{
+  "folders": [
+    { "name": "Root", "path": "." },
+    { "name": "Server (Backend)", "path": "server" },
+    { "name": "Client (Frontend)", "path": "client" }
+  ],
+  "settings": {
+    "editor.formatOnSave": true,
+    "editor.tabSize": 2,
+    "files.exclude": {
+      "**/node_modules": true
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "esbenp.prettier-vscode",
+      "dbaeumer.vscode-eslint",
+      "bradlc.vscode-tailwindcss",
+      "humao.rest-client"
+    ]
+  }
+}
